@@ -21,6 +21,16 @@ export function AboutPage() {
           deixou de ser entretenimento e virou linguagem. Hoje falo essa linguagem profissionalmente.
         </p>
       </div>
+    <div class="about-block full anim-fade-up" style="animation-delay:0.1s" data-label="// ensino">
+        <p>
+          Técnico em Informática integrado médio - IFPI - A escolha do técnico não foi atoa, tinha conhecimento que seria o inicío da jornada para matar minha curiosidade. (Concluído). <p>
+          Tecnologo em A.D.S - IFPI - Onde atualmente estou aprofudando nos conceitos técnincos, conhecendo novas tecnologias, desenvolvendo projetos e habilidades mais profissionais. (30% concluído).
+          <p>
+          Certificações: 
+          Densevolvimento de jogos 3D - IFPI, Segurança em Tecnologia da Informação - Fundação Bradesco, Administrando Banco de Dados - Fundação Bradesco, Banco de Dados - Fundação Bradesco,
+          Claude Code - Antrophic, Curso Full-Stack JavaScript- Udemy
+        </p>
+      </div>
 
       <div class="about-block anim-fade-up" style="animation-delay:0.25s" data-label="// mentalidade">
         <p>
@@ -47,10 +57,15 @@ export function AboutPage() {
           <span class="skill-tag">Clean Code</span>
           <span class="skill-tag">MySQL</span>
           <span class="skill-tag">SQL</span>
+          <span class="skill-tag">Docker</span>
           <span class="skill-tag">HTML5</span>
           <span class="skill-tag">CSS3</span>
           <span class="skill-tag">JavaScript</span>
           <span class="skill-tag">Git</span>
+          <span class="skill-tag">GitHub</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">Node.JS</span>
+          <span class="skill-tag">Next.JS</span>
         </div>
       </div>
 
