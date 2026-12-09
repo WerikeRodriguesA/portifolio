@@ -13,7 +13,7 @@ export function HomePage() {
       </h1>
 
       <p class="home-role anim-fade-up" style="animation-delay: 0.5s">
-        Backend Developer · Java · Python · JavaScript
+        Backend Developer · Java · Python · TypeScript
       </p>
 
       <p class="home-lore anim-fade-up" style="animation-delay: 0.7s">
@@ -26,7 +26,7 @@ export function HomePage() {
       <div class="stats-row anim-fade-up" style="animation-delay: 0.9s">
         <div class="stat">
           <span class="stat-label">Projetos</span>
-          <span class="stat-value">6.5</span>
+          <span class="stat-value">11.5</span>
         </div>
         <div class="stat">
           <span class="stat-label">Nível</span>

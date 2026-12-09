@@ -16,7 +16,7 @@ function initHUD() {
     const hud = [
         { cls: 'hud-corner hud-tl', html: 'WRA_DEV<span class="blink">█</span>' },
         { cls: 'hud-corner hud-tr', id: 'hud-time' },
-        { cls: 'hud-corner hud-bl', html: 'v1.0.2 — PORTFOLIO' },
+        { cls: 'hud-corner hud-bl', html: 'v1.0.4 — PORTFOLIO' },
         { cls: 'hud-corner hud-br', html: 'STATUS: <span style="color:var(--accent)">ONLINE</span>' },
     ];
 
